@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.fame4you/website-check-mcp",
+  "title": "Fame4You SEO & GEO Website-Check MCP",
+  "description": "Free stateless remote MCP server for technical SEO and GEO (AI-Search visibility) website audits: 24 search & AI crawlers, canonicals, sitemaps, JSON-LD entities, SSR readability, and 2026 SME benchmark.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.fame4you.io/website-check#mcp",
+  "repository": {
+    "url": "https://github.com/Keystroke-droid/fame4you-geo-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.fame4you.io/api/mcp"
+    }
+  ]
+}
