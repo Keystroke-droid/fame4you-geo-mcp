@@ -1,5 +1,7 @@
 # Fame4You SEO & GEO Website-Check — Public Remote MCP Server
 
+[![Fame4You Website-Check MCP connector](https://glama.ai/mcp/connectors/io.fame4you/fame4you-seo-and-geo-audit/badges/score.svg)](https://glama.ai/mcp/connectors/io.fame4you/fame4you-seo-and-geo-audit)
+
 Free, stateless, zero-auth **Model Context Protocol (MCP)** server over Streamable HTTP (JSON-RPC 2.0) for auditing any public website's technical **SEO** and **GEO (Generative Engine Optimization / AI-Search visibility)**.
 
 - **Remote MCP Endpoint:** `https://www.fame4you.io/api/mcp`
